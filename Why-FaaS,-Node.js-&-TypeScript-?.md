@@ -1,10 +1,12 @@
 ## What is FaaS ?
 
-FaaS 全称 Function as a Service，即函数服务，开发者只需编写函数并托管给服务商，由服务商来负责其它所有的事情。
-
-FaaS 与 PaaS(Platform as a Service) 由于都只需关注业务代码，无需关心运维和底层，因此并称 Serverless。
-
 ![Fass示意图](https://user-images.githubusercontent.com/215433/56105409-a8876e80-5f6e-11e9-9f37-363db9434a56.jpg)
+
+如上图所示，Serverless 是指由服务商来完全托管服务底层的服务，托管对象可以是函数或者应用。
+
+FaaS(Function as a Service)是专指 Serverless 服务中的函数服务，开发者上传函数后，由服务商来负责按需执行和横向扩容等事情。
+
+当托管对象为应用时，我们一般称为 PaaS（Platform as a Service）。
 
 ## Why Serverless ?
 
