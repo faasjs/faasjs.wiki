@@ -66,17 +66,15 @@ http 触发器用于接收来自于 API 网关触发的网络请求事件。
 
 ### 500 状态
 
-* **errors** 必有，Error 对象的数组
+* **error** 必有，Error 对象
   * **message** 必有，错误信息内容
 
 例：
 
 ```json
 {
-  "errors": [
-    {
-      "message": "出错啦"
-    }
-  ]
+  "error": {
+    "message": "出错啦"
+  }
 }
 ```
