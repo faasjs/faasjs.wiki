@@ -1,5 +1,3 @@
-# http 触发器
-
 http 触发器用于接收来自于 API 网关触发的网络请求事件。
 
 ## 步骤函数格式规范
@@ -9,6 +7,20 @@ http 触发器用于接收来自于 API 网关触发的网络请求事件。
 * **method** 请求方法，如 `POST`
 * **path** 请求路径，以 `/` 开头，如 `/page`
 * **param** 入参设置，支持入参校验和格式转换
+
+#### 入参设置支持的的配置项
+
+* **required** `boolean` 是否必填
+
+例：
+
+```javascript
+param: {
+  user_id: {
+    required: true
+  }
+}
+```
 
 ### 入参
 
