@@ -2,7 +2,26 @@
 
 http 触发器用于接收来自于 API 网关触发的网络请求事件。
 
-## 请求规范
+## 步骤函数格式规范
+
+### 入参
+
+入参为一个 Object 类型的对象，包含以下 key：
+
+* **method** 请求方法，如 `POST`
+* **header** 请求头，如 `{ "Content-Type":"application/json; charset=UTF-8" }`
+* **query** 请求参数，如 `{ key: "value" }`
+* **body** 请求体，如 `{ key: "value" }`
+
+### 出参
+
+出参支持三种情况：
+
+1. 无出参：`undefined` 或 `null`
+2. 正常出参：内容将被 `JSON.stringify` 处理
+3. 异常出参：必须为 `Error` 对象
+
+## HTTP 请求规范
 
 ### Headers
 
