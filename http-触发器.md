@@ -17,7 +17,7 @@ http 触发器用于接收来自于 API 网关触发的网络请求事件。
 * **method** 请求方法，如 `POST`
 * **header** 请求头，如 `{ "Content-Type":"application/json; charset=UTF-8" }`
 * **query** 请求参数，如 `{ key: "value" }`
-* **body** 请求体，如 `{ key: "value" }`
+* **body** 请求体，若 Content-Type 为 json，会自动转换成对象
 * **params** 经过入参设置处理后的入参数据，入参设置中未配置的参数将不会出现在这里
 
 ### 出参
