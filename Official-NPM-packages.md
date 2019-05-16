@@ -25,6 +25,7 @@
 |---|---|---|
 |[@faasjs/provider-tencentcloud-scf](https://github.com/faasjs/provider-tencentcloud-scf)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/beta.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|
 |[@faasjs/provider-tencentcloud-apigateway](https://github.com/faasjs/provider-tencentcloud-apigateway)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/beta.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|
+|[@faasjs/provider-mysql](https://github.com/faasjs/mysql)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-mysql/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-mysql)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/provider-mysql/beta.svg)](https://www.npmjs.com/package/@faasjs/provider-mysql)|
 
 ## Util
 
