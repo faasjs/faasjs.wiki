@@ -17,14 +17,14 @@
 
 |Name|Stable|Beta|
 |---|---|---|
-|[@faasjs/trigger-http](https://github.com/faasjs/trigger-http)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/trigger-http/stable.svg)](https://www.npmjs.com/package/@faasjs/trigger-http)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/trigger-http/latest.svg)](https://www.npmjs.com/package/@faasjs/trigger-http)|
+|[@faasjs/trigger-http](https://github.com/faasjs/trigger-http)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/trigger-http/stable.svg)](https://www.npmjs.com/package/@faasjs/trigger-http)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/trigger-http/beta.svg)](https://www.npmjs.com/package/@faasjs/trigger-http)|
 
 ## Provider
 
 |Name|Stable|Beta|
 |---|---|---|
-|[@faasjs/provider-tencentcloud-scf](https://github.com/faasjs/provider-tencentcloud-scf)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/latest.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|
-|[@faasjs/provider-tencentcloud-apigateway](https://github.com/faasjs/provider-tencentcloud-apigateway)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/latest.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|
+|[@faasjs/provider-tencentcloud-scf](https://github.com/faasjs/provider-tencentcloud-scf)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-scf/beta.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-scf)|
+|[@faasjs/provider-tencentcloud-apigateway](https://github.com/faasjs/provider-tencentcloud-apigateway)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/stable.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/provider-tencentcloud-apigateway/beta.svg)](https://www.npmjs.com/package/@faasjs/provider-tencentcloud-apigateway)|
 
 ## Util
 
