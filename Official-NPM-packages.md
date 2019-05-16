@@ -10,8 +10,8 @@
 
 |Name|Stable|Beta|
 |---|---|---|
-|[@faasjs/flow](https://github.com/faasjs/flow)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow/stable.svg)](https://www.npmjs.com/package/@faasjs/flow)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/flow/latest.svg)](https://www.npmjs.com/package/@faasjs/flow)|
-|[@faasjs/flow-tencentcloud](https://github.com/faasjs/flow-tencentcloud)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/stable.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/latest.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|
+|[@faasjs/flow](https://github.com/faasjs/flow)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow/stable.svg)](https://www.npmjs.com/package/@faasjs/flow)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/flow/beta.svg)](https://www.npmjs.com/package/@faasjs/flow)|
+|[@faasjs/flow-tencentcloud](https://github.com/faasjs/flow-tencentcloud)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/stable.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/beta.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|
 
 ## Trigger
 
@@ -30,7 +30,7 @@
 
 |Name|Stable|Beta|
 |---|---|---|
-|[@faasjs/logger](https://github.com/faasjs/logger)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/logger/stable.svg)](https://www.npmjs.com/package/@faasjs/logger)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/logger/beta.svg)](https://www.npmjs.com/package/@faasjs/logger)|
-|[@faasjs/deep_merge](https://github.com/faasjs/deep_merge)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/deep_merge/stable.svg)](https://www.npmjs.com/package/@faasjs/deep_merge)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/deep_merge/beta.svg)](https://www.npmjs.com/package/@faasjs/deep_merge)|
-|[@faasjs/request](https://github.com/faasjs/request)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/request/stable.svg)](https://www.npmjs.com/package/@faasjs/request)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/request/beta.svg)](https://www.npmjs.com/package/@faasjs/request)|
-|[@faasjs/eslint-config-recommended](https://github.com/faasjs/eslint-config-recommended)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/eslint-config-recommended/stable.svg)](https://www.npmjs.com/package/@faasjs/eslint-config-recommended)|[![NPM Latest Version](https://img.shields.io/npm/v/@faasjs/eslint-config-recommended/beta.svg)](https://www.npmjs.com/package/@faasjs/eslint-config-recommended)|
+|[@faasjs/logger](https://github.com/faasjs/logger)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/logger/stable.svg)](https://www.npmjs.com/package/@faasjs/logger)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/logger/beta.svg)](https://www.npmjs.com/package/@faasjs/logger)|
+|[@faasjs/deep_merge](https://github.com/faasjs/deep_merge)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/deep_merge/stable.svg)](https://www.npmjs.com/package/@faasjs/deep_merge)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/deep_merge/beta.svg)](https://www.npmjs.com/package/@faasjs/deep_merge)|
+|[@faasjs/request](https://github.com/faasjs/request)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/request/stable.svg)](https://www.npmjs.com/package/@faasjs/request)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/request/beta.svg)](https://www.npmjs.com/package/@faasjs/request)|
+|[@faasjs/eslint-config-recommended](https://github.com/faasjs/eslint-config-recommended)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/eslint-config-recommended/stable.svg)](https://www.npmjs.com/package/@faasjs/eslint-config-recommended)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/eslint-config-recommended/beta.svg)](https://www.npmjs.com/package/@faasjs/eslint-config-recommended)|
