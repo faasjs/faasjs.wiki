@@ -5,13 +5,7 @@
 |[faasjs](https://github.com/faasjs/faasjs)|[![NPM Stable Version](https://img.shields.io/npm/v/faasjs/stable.svg)](https://www.npmjs.com/package/faasjs)|[![NPM Beta Version](https://img.shields.io/npm/v/faasjs/beta.svg)](https://www.npmjs.com/package/faasjs)|[![Build Status](https://img.shields.io/travis/com/faasjs/faasjs.svg)](https://travis-ci.com/faasjs/faasjs)|
 |[@faasjs/cli](https://github.com/faasjs/cli)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/cli/stable.svg)](https://www.npmjs.com/package/@faasjs/cli)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/cli/beta.svg)](https://www.npmjs.com/package/@faasjs/cli)|[![Build Status](https://img.shields.io/travis/com/faasjs/cli.svg)](https://travis-ci.com/faasjs/cli)|
 |[@faasjs/deployer](https://github.com/faasjs/deployer)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/deployer/stable.svg)](https://www.npmjs.com/package/@faasjs/deployer)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/deployer/beta.svg)](https://www.npmjs.com/package/@faasjs/deployer)|[![Build Status](https://img.shields.io/travis/com/faasjs/deployer.svg)](https://travis-ci.com/faasjs/deployer)|
-
-## Flow
-
-|Name|Stable|Beta|Status|
-|---|---|---|---|
 |[@faasjs/flow](https://github.com/faasjs/flow)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow/stable.svg)](https://www.npmjs.com/package/@faasjs/flow)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/flow/beta.svg)](https://www.npmjs.com/package/@faasjs/flow)|[![Build Status](https://img.shields.io/travis/com/faasjs/flow.svg)](https://travis-ci.com/faasjs/flow)|
-|[@faasjs/flow-tencentcloud](https://github.com/faasjs/flow-tencentcloud)|[![NPM Stable Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/stable.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|[![NPM Beta Version](https://img.shields.io/npm/v/@faasjs/flow-tencentcloud/beta.svg)](https://www.npmjs.com/package/@faasjs/flow-tencentcloud)|[![Build Status](https://img.shields.io/travis/com/faasjs/flow-tencentcloud.svg)](https://travis-ci.com/faasjs/flow-tencentcloud)|
 
 ## Trigger
 
