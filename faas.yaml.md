@@ -41,9 +41,9 @@ providers:
 
 ### 插件节点
 
-插件配置名可自行设定，多个同类插件可以设定为多个插件配置。
+节点名可自行设定，多个同类插件可以设定为多个插件配置。
 
-此外支持 `defualts` 节点，即当使用插件时未配置插件配置名时，会查找 defaults 节点中的默认配置名及其对应的配置内容。
+若节点名为插件的名字，则视为该插件的默认节点。
 
 * **type** 插件类型
 * **provider** 服务商名字，即 providers 中设置的 key；对于非服务商云资源（如数据库），此项不填写
@@ -53,9 +53,7 @@ providers:
 
 ```yaml
 plugins:
-  defaults:
-    function: second_faas
-  first_faas:
+  function:
     provider: first
     type: faas
     config:
